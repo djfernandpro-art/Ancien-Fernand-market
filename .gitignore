@@ -1,0 +1,11 @@
+# Mots de passe et réglages secrets
+.env
+config/config.local.php
+
+# Pièces d'identité, journaux, sauvegardes
+storage/private/
+storage/logs/
+backups/
+
+# Bibliothèques installées automatiquement
+vendor/
